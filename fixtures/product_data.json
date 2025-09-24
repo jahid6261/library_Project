@@ -1,0 +1,171 @@
+[
+  {
+    "model": "library.author",
+    "pk": 1,
+    "fields": {
+      "name": "Humayun Ahmed",
+      "biography": "Famous Bangladeshi writer, dramatist, screenwriter and filmmaker."
+    }
+  },
+  {
+    "model": "library.author",
+    "pk": 2,
+    "fields": {
+      "name": "J.K. Rowling",
+      "biography": "Author of the Harry Potter fantasy series."
+    }
+  },
+  {
+    "model": "library.category",
+    "pk": 1,
+    "fields": {
+      "name": "Fiction",
+      "description": "Fictional and imaginative stories."
+    }
+  },
+  {
+    "model": "library.category",
+    "pk": 2,
+    "fields": {
+      "name": "Fantasy",
+      "description": "Fantasy novels and magical adventures."
+    }
+  },
+
+
+  {
+    "model": "library.book",
+    "pk": 1,
+    "fields": {
+      "title": "Misir Ali Omnibus",
+      "author": 1,
+      "isbn": "HA-1111",
+      "image": "",
+      "category": 1
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 2,
+    "fields": {
+      "title": "Himu Rimande",
+      "author": 1,
+      "isbn": "HA-1112",
+      "image": "",
+      "category": 1
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 3,
+    "fields": {
+      "title": "Nondito Noroke",
+      "author": 1,
+      "isbn": "HA-1113",
+      "image": "",
+      "category": 1
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 4,
+    "fields": {
+      "title": "Debi",
+      "author": 1,
+      "isbn": "HA-1114",
+      "image": "",
+      "category": 1
+    }
+  },
+
+  
+  {
+    "model": "library.book",
+    "pk": 5,
+    "fields": {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": 2,
+      "isbn": "JKR-2001",
+      "image": "",
+      "category": 2
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 6,
+    "fields": {
+      "title": "Harry Potter and the Chamber of Secrets",
+      "author": 2,
+      "isbn": "JKR-2002",
+      "image": "",
+      "category": 2
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 7,
+    "fields": {
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "author": 2,
+      "isbn": "JKR-2003",
+      "image": "",
+      "category": 2
+    }
+  },
+  {
+    "model": "library.book",
+    "pk": 8,
+    "fields": {
+      "title": "Harry Potter and the Goblet of Fire",
+      "author": 2,
+      "isbn": "JKR-2004",
+      "image": "",
+      "category": 2
+    }
+  },
+
+  
+  {
+    "model": "members.member",
+    "pk": 1,
+    "fields": {
+      "name": "Jahid Alam",
+      "email": "jahid@example.com",
+      "membership_date": "2024-01-01"
+    }
+  },
+  {
+    "model": "members.member",
+    "pk": 2,
+    "fields": {
+      "name": "tarke mahabub",
+      "email": "tarek@example.com",
+      "membership_date": "2024-03-15"
+    }
+  },
+
+  
+  {
+    "model": "members.borrowrecord",
+    "pk": 1,
+    "fields": {
+      "book": 1,
+      "member": 1,
+      "borrow_date": "2025-09-01",
+      "return_date": null,
+      "status": "Borrowed"
+    }
+  },
+  {
+    "model": "members.borrowrecord",
+    "pk": 2,
+    "fields": {
+      "book": 5,
+      "member": 2,
+      "borrow_date": "2025-09-05",
+      "return_date": null,
+      "status": "Pending"
+    }
+  }
+] 
+ 
